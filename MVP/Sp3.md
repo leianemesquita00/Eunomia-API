@@ -44,9 +44,9 @@
 
 ## 📊 Critérios de Aceitação 
 - Dashboard no Power BI exibe exclusivamente dados já limpos, padronizados e sem valores nulos inconsistentes ou erros.
--Uma visualização dedicada contendo, no mínimo, Razão Social, CNAE Principal / Setor Econômico, Natureza Jurídica e Região/Zona (via faixa de CEP) de São José dos Campos.
--Visualização específicos para distribuição por Sexo e Nível de Escolaridade dos trabalhadores de São José dos Campos.
--O repositório no GitHub possui estrutura de diretórios clara e padronizada. 
+- Uma visualização dedicada contendo, no mínimo, Razão Social, CNAE Principal / Setor Econômico, Natureza Jurídica e Região/Zona (via faixa de CEP) de São José dos Campos.
+- Visualização específicos para distribuição por Sexo e Nível de Escolaridade dos trabalhadores de São José dos Campos.
+- O repositório no GitHub possui estrutura de diretórios clara e padronizada. 
   
 
 ---
