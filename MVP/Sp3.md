@@ -54,15 +54,10 @@
 ## 📈 Métricas de Validação   
 - Entrega Funcional: 5 de 5 User Stories da Sprint 3 concluídas (100% do escopo planejado para a entrega final).
 
-- Confiabilidade dos Dados: Sem divergências críticas entre os arquivos processados no Python e os indicadores apresentados no Power BI.
+- Confiabilidade dos Dados: Sem divergências críticas entre os arquivos processados nas tabelas e os indicadores apresentados nas visualizações gráficas desenvolvidas através do Power BI.
 
 - Documentação: 100% das fontes públicas, regras de tratamento (CNAE, Natureza Jurídica, faixas de CEP de SJC) e instruções de uso registradas no repositório GitHub do projeto Eunomia. 
 
 ---
-
-## 🚀 Próximos Passos
-- Melhorias planejadas após feedback;
-
-- Ajustes de usabilidade: Otimização do layout visual e paleta de cores do Power BI, consulta com o cliente a fim de identificar quais informações e respostas este considera mais desejáveis/importantes para seus fins e desenvolvimento mais detalhado e formalizado da documentação necessária.
 
 ## 📂 Anexos / Evidências
