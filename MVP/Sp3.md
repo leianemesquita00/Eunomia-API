@@ -61,3 +61,9 @@
 ---
 
 ## 📂 Anexos / Evidências
+- Vídeo da solução
+- <video src="MVP/Imagens/MVPEUNOMIA.mp4" width="320" height="240" controls></video>
+
+- Link da solução no [PowerBI](https://app.powerbi.com/view?r=eyJrIjoiNzM5NzZkNDQtNzg4OC00MmQ4LTk2ZjUtMTI5MDllMTlhMDJjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9).
+
+- Link [Relatório](MVP/Relatorio_API_Eunomia.pdf)
