@@ -52,9 +52,11 @@
 ---
 
 ## 📈 Métricas de Validação   
-- Desempenho e Interatividade: Tempo de carregamento do mapa de calor e aplicação de filtros em menos de 3 segundos.
-- Cobertura de Dados: 100% dos registros essenciais da região de São José dos Campos tratados,representados corretamente nas visualizações do Power BI.
-- Aderência aos Requisitos: Validação de que todas as user story de usuário planejadas para a Sprint 2 entregam os resultados analíticos esperados pelo analista/usuário-alvo.  
+- Entrega Funcional: 5 de 5 User Stories da Sprint 3 concluídas (100% do escopo planejado para a entrega final).
+
+- Confiabilidade dos Dados: Sem divergências críticas entre os arquivos processados no Python e os indicadores apresentados no Power BI.
+
+- Documentação: 100% das fontes públicas, regras de tratamento (CNAE, Natureza Jurídica, faixas de CEP de SJC) e instruções de uso registradas no repositório GitHub do projeto Eunomia. 
 
 ---
 
