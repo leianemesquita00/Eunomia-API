@@ -66,4 +66,4 @@
 
 - Link da solução no [PowerBI](https://app.powerbi.com/view?r=eyJrIjoiNzM5NzZkNDQtNzg4OC00MmQ4LTk2ZjUtMTI5MDllMTlhMDJjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9).
 
-- Link [Relatório](/Relatorio_API_Eunomia.pdf)
+- Link [Relatório](https://github.com/leianemesquita00/Eunomia-API/blob/main/MVP/Relatorio_API_Eunomia.pdf)
