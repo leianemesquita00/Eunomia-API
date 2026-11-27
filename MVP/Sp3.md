@@ -43,9 +43,11 @@
 ---
 
 ## 📊 Critérios de Aceitação 
-- Além da conectividade entre os campos, deve ser comprovada que é possível a filtragem de dados sem perda de informações
-- Visualização de dados relevantes através de montagens gráficas inciais
-- Métricas coletadas: Respostas consistentes e sem perda de dados.
+- Dashboard no Power BI exibe exclusivamente dados já limpos, padronizados e sem valores nulos inconsistentes ou erros.
+-Uma visualização dedicada contendo, no mínimo, Razão Social, CNAE Principal / Setor Econômico, Natureza Jurídica e Região/Zona (via faixa de CEP) de São José dos Campos.
+-Visualização específicos para distribuição por Sexo e Nível de Escolaridade dos trabalhadores de São José dos Campos.
+-O repositório no GitHub possui estrutura de diretórios clara e padronizada. 
+  
 
 ---
 
