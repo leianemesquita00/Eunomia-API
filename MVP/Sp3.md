@@ -38,6 +38,7 @@
 |--------|----------------------------------------------|----------|
 | 01     |Coleta, tratamento inicial via Google Colab (Python) e estruturação das primeiras visualizações no Power BI | Concluído|
 | 02     | Refinamento dos dashboards, validação com o cliente (CADI/Secretaria) e consolidação da documentação no GitHub |  Concluído |
+| 03     | consolidação dos dashboards, validação com o cliente (CADI/Secretaria) organização das documentações no repositório do GitHub com vídeo com demonstrativo |  Concluído |
 
 ---
 
