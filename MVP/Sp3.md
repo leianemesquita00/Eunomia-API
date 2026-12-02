@@ -61,7 +61,7 @@
 ---
 
 ## 📂 Anexos / Evidências
-- [Vídeo](https://drive.google.com/file/d/1VMM-aIYNDDXhZl-yJJp4dXYkqKndX6Zk/view?usp=sharing) da solução
+- [Vídeo](https://youtu.be/uKOyq9vzIE0) da solução
 
 - Link da solução no [PowerBI](https://app.powerbi.com/view?r=eyJrIjoiOWMwMmZmNzgtZmZmYi00Njg0LWE5ZDEtYzY5NGFlMzc2ZmJiIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9).
 
